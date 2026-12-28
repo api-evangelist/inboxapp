@@ -64,5 +64,163 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Inboxapp is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://inboxapp.com
+Inboxapp provides a shared inbox and CRM platform that aggregates messages from X, LinkedIn, email and other channels into a single conversation view. Teams can tag, assign, and follow up on leads, deals and support tickets, ensuring no message is missed. The service includes pricing plans, documentation, a changelog, a blog, and a support center, and it offers a login portal for users. Inboxapp is operated by Inbox Tech Inc., founded in 2026.
+
+**Areas:** Company · CRM · Messaging · Sales · Collaboration
+
+## Inboxapp on APIs.io
+
+Everything profiled for Inboxapp is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/inboxapp/](https://apis.io/providers/inboxapp/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Inboxapp API](https://apis.io/apis/inboxapp/inboxapp-api-2/) — Inboxapp provides a shared inbox and CRM platform with a developer API documented on the Mintlify site.
+- [Inboxapp Account Links API](https://apis.io/apis/inboxapp/inboxapp-account-links-api/) — The Account Links API from Inboxapp, for account links.
+- [Inboxapp Colors API](https://apis.io/apis/inboxapp/inboxapp-colors-api/) — The Colors API from Inboxapp, for colors.
+- [Inboxapp Contacts API](https://apis.io/apis/inboxapp/inboxapp-contacts-api/) — The Contacts API from Inboxapp, for contacts.
+- [Inboxapp Events API](https://apis.io/apis/inboxapp/inboxapp-events-api/) — The Events API from Inboxapp, for events.
+- [Inboxapp Members API](https://apis.io/apis/inboxapp/inboxapp-members-api/) — The Members API from Inboxapp, for members.
+- [Inboxapp Messages API](https://apis.io/apis/inboxapp/inboxapp-messages-api/) — The Messages API from Inboxapp, for messages.
+- [Inboxapp People API](https://apis.io/apis/inboxapp/inboxapp-people-api/) — People on the platforms, found through the team's account links whether or not Inboxapp knows them yet.
+- [Inboxapp Platforms API](https://apis.io/apis/inboxapp/inboxapp-platforms-api/) — The Platforms API from Inboxapp, for platforms.
+- [Inboxapp Relationships API](https://apis.io/apis/inboxapp/inboxapp-relationships-api/) — How an account link stands with a profile on the platform, and requests that change it.
+- [Inboxapp Statuses API](https://apis.io/apis/inboxapp/inboxapp-statuses-api/) — The Statuses API from Inboxapp, for statuses.
+- [Inboxapp Tags API](https://apis.io/apis/inboxapp/inboxapp-tags-api/) — The Tags API from Inboxapp, for tags.
+- [Inboxapp Team API](https://apis.io/apis/inboxapp/inboxapp-team-api/) — The Team API from Inboxapp, for team.
+- [Inboxapp Threads API](https://apis.io/apis/inboxapp/inboxapp-threads-api/) — The Threads API from Inboxapp, for threads.
+- [Inboxapp Views API](https://apis.io/apis/inboxapp/inboxapp-views-api/) — The named sets of threads the team works from: system views and the views its members saved.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Inboxapp Webhooks](https://apis.io/asyncapis/inboxapp/inboxapp-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [inboxapp-mcp.yml](https://apis.io/servers/inboxapp/inboxapp-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Inboxapp Agentic Access](https://apis.io/agentic-access/inboxapp/inboxapp-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetContactsResponse](https://apis.io/schemas/inboxapp/inboxapp-get-contacts-response/)
+- [GetPlatformsResponse](https://apis.io/schemas/inboxapp/inboxapp-get-platforms-response/)
+- [GetThreadsResponse](https://apis.io/schemas/inboxapp/inboxapp-get-threads-response/)
+- [PostApiV2MessagesRequest](https://apis.io/schemas/inboxapp/inboxapp-post-api-v2-messages-request/)
+- [PostMessagesResponse](https://apis.io/schemas/inboxapp/inboxapp-post-messages-response/)
+- [PostThreadsMessagesRequest](https://apis.io/schemas/inboxapp/inboxapp-post-threads-messages-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Inboxapp Context](https://apis.io/jsonld/inboxapp/inboxapp-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Inboxapp API Rules](https://apis.io/rules/inboxapp/inboxapp-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Inboxapp Authentication](https://apis.io/security/inboxapp/inboxapp-authentication/)
+- [Inboxapp Domain Security](https://apis.io/security/inboxapp/inboxapp-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Inboxapp Plans Pricing](https://apis.io/plans/inboxapp/inboxapp-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://inboxapp.com)
+- [Documentation](https://docs.inboxapp.com)
+- [Getting started](https://docs.inboxapp.com/get-started/set-up)
+- [API reference](https://docs.inboxapp.com/llms.txt)
+- [Pricing](https://inboxapp.com/pricing)
+- [Support](https://inboxapp.com/support)
+- [Changelog](https://inboxapp.com/changelog)
+- [Blog](https://inboxapp.com/blog)
+- [Terms of service](https://inboxapp.com/terms)
+- [Privacy policy](https://inboxapp.com/privacy)
+- [GitHub](https://github.com/inboxhq)
+- [Status](https://status.inboxapp.com/)
+
+## API Evangelist rating
+
+**Kin Score 45.8** — developing · rubric 0.30.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.7 |
+| Contract quality | 33.4 |
+| Contract governance | 19.7 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 57.4 |
+
+**Agent readiness 41.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inboxapp/](https://apis.io/providers/inboxapp/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Inboxapp: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/inboxapp/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
