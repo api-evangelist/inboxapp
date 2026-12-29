@@ -112,16 +112,35 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Inboxapp Agentic Access](https://apis.io/agentic-access/inboxapp/inboxapp-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (25)
 
 The data models the API reads and writes.
 
+- [AccountLink](https://apis.io/schemas/inboxapp/inboxapp-account-link/)
+- [ConnectionRequest](https://apis.io/schemas/inboxapp/inboxapp-connection-request/)
+- [ConnectionRequestCreate](https://apis.io/schemas/inboxapp/inboxapp-connection-request-create/)
+- [ContactUpdate](https://apis.io/schemas/inboxapp/inboxapp-contact-update/)
+- [EventPage](https://apis.io/schemas/inboxapp/inboxapp-event-page/)
 - [GetContactsResponse](https://apis.io/schemas/inboxapp/inboxapp-get-contacts-response/)
 - [GetPlatformsResponse](https://apis.io/schemas/inboxapp/inboxapp-get-platforms-response/)
 - [GetThreadsResponse](https://apis.io/schemas/inboxapp/inboxapp-get-threads-response/)
+- [Member](https://apis.io/schemas/inboxapp/inboxapp-member/)
+- [MemberPage](https://apis.io/schemas/inboxapp/inboxapp-member-page/)
+- [Message](https://apis.io/schemas/inboxapp/inboxapp-message/)
+- [PersonList](https://apis.io/schemas/inboxapp/inboxapp-person-list/)
+- [PlatformInfo](https://apis.io/schemas/inboxapp/inboxapp-platform-info/)
 - [PostApiV2MessagesRequest](https://apis.io/schemas/inboxapp/inboxapp-post-api-v2-messages-request/)
 - [PostMessagesResponse](https://apis.io/schemas/inboxapp/inboxapp-post-messages-response/)
 - [PostThreadsMessagesRequest](https://apis.io/schemas/inboxapp/inboxapp-post-threads-messages-request/)
+- [SendRequest](https://apis.io/schemas/inboxapp/inboxapp-send-request/)
+- [Status](https://apis.io/schemas/inboxapp/inboxapp-status/)
+- [StatusCreate](https://apis.io/schemas/inboxapp/inboxapp-status-create/)
+- [StatusUpdate](https://apis.io/schemas/inboxapp/inboxapp-status-update/)
+- [Tag](https://apis.io/schemas/inboxapp/inboxapp-tag/)
+- [TagCreate](https://apis.io/schemas/inboxapp/inboxapp-tag-create/)
+- [TagUpdate](https://apis.io/schemas/inboxapp/inboxapp-tag-update/)
+- [Thread](https://apis.io/schemas/inboxapp/inboxapp-thread/)
+- [ViewPage](https://apis.io/schemas/inboxapp/inboxapp-view-page/)
 
 #### JSON-LD (1)
 
@@ -167,18 +186,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.8** — developing · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 46.3** — developing · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 76.7 |
-| Contract quality | 33.4 |
+| Contract quality | 34.2 |
 | Contract governance | 19.7 |
 | Operational transparency | 57.1 |
-| Developer ergonomics | 35.7 |
+| Developer ergonomics | 36.5 |
 | Access clarity | 57.4 |
 
-**Agent readiness 41.3** — agent-ready (gated down from agent-native)
+**Agent readiness 43.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -192,7 +211,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | verified |
-| Agent Skills | — |
+| Agent Skills | partial |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -208,8 +227,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | listed |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 25.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inboxapp/](https://apis.io/providers/inboxapp/).
 
